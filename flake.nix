@@ -21,7 +21,7 @@
       url = "github:hercules-ci/flake-parts";
     };
     nixpkgs = {
-      url = "github:NixOS/nixpkgs/nixos-26.05";
+      url = "github:NixOS/nixpkgs/nixos-26.11";
     };
     systems = {
       url = "github:nix-systems/default";
