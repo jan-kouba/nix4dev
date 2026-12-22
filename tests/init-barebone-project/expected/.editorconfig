@@ -14,7 +14,7 @@ charset = utf-8
 trim_trailing_whitespace = true
 
 # Bash
-[*.sh]
+[{*.sh,.envrc}]
 indent_size = 2
 
 # JSON
