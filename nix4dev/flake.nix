@@ -29,7 +29,7 @@
       url = "github:hercules-ci/flake-parts";
     };
     test-input-nixpkgs = {
-      url = "github:NixOS/nixpkgs/nixos-26.05";
+      url = "github:NixOS/nixpkgs/nixos-26.11";
     };
     test-input-systems = {
       url = "github:nix-systems/default";

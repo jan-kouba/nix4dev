@@ -17,7 +17,7 @@
           lib.mkIf (!config.nix4dev.editorconfig.disable)
             ''
               # Bash
-              [*.sh]
+              [{*.sh,.envrc}]
               indent_size = 2
             '';
       };
