@@ -1,5 +1,19 @@
 # Changelog
 
+### [v0.3.4](https://github.com/jan-kouba/nix4dev/compare/v0.3.3...v0.3.4) (2026-12-22)
+
+#### Features
+
+* Update to nixos 26.11 (#153)
+([8805e80](https://github.com/jan-kouba/nix4dev/commit/8805e80af59c1d489a4be23d3bc1b015081935eb)),
+closes [#153](https://github.com/jan-kouba/nix4dev/issues/153)
+
+#### Fixes
+
+* Mitigate bug in rsync-3.5.0 (#148)
+([288c5b2](https://github.com/jan-kouba/nix4dev/commit/288c5b212486849079adbe55d88b14cee818e651)),
+closes [#148](https://github.com/jan-kouba/nix4dev/issues/148)
+
 ### [v0.3.3](https://github.com/jan-kouba/nix4dev/compare/v0.3.2...v0.3.3) (2026-06-11)
 
 #### Features
@@ -68,7 +82,7 @@ closes [#120](https://github.com/jan-kouba/nix4dev/issues/120)
 ([b9c86e1](https://github.com/jan-kouba/nix4dev/commit/b9c86e1b01b966107801b5a6c6819851b59f16fa)),
 closes [#126](https://github.com/jan-kouba/nix4dev/issues/126)
 
-## [v0.3.0](https://github.com/jan-kouba/nix4dev/compare/v0.2.0...v0.3.0) (2025-07-26)
+## [v0.3.0](https://github.com/jan-kouba/nix4dev/compare/v0.2.0...v0.3.0) (2025-07-27)
 
 ### Features
 
